@@ -17,7 +17,7 @@ The project combines generative AI, prompt engineering, API integration and desk
 
 ## System Architecture
 
-![image alt](https://github.com/draindraw/CHAT-AI/tree/3461f0e27e0a9fea2f644879fed47fe795a7355a/chatAI)
+![image alt](https://github.com/draindraw/CHAT-AI/blob/3461f0e27e0a9fea2f644879fed47fe795a7355a/chatAI/draindraw-CHAT-AI-diagram.png)
 
 The application consists of two primary components:
 
